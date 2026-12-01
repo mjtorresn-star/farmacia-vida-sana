@@ -1,5 +1,4 @@
 # Farmacia Vida Sana
-
 ## Descripción
 Programa básico desarrollado en Python que representa productos de una farmacia mediante el uso de una clase y objetos. Permite mostrar información de los productos, simular ventas y actualizar el stock disponible.
 
